@@ -1,4 +1,4 @@
-/* Yenaganti Vignesh — Portfolio Interactions */
+/* Vignesh Yenaganti — Portfolio Interactions */
 
 (() => {
   const root = document.documentElement;
@@ -17,7 +17,7 @@
   };
 
   try {
-    const saved = localStorage.getItem('yv-theme');
+    const saved = localStorage.getItem('vy-theme');
     if (saved === 'light' || saved === 'dark') {
       applyTheme(saved);
     }
@@ -29,7 +29,7 @@
     const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
     applyTheme(next);
     try {
-      localStorage.setItem('yv-theme', next);
+      localStorage.setItem('vy-theme', next);
     } catch {
       // Ignore storage errors
     }

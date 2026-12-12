@@ -1,4 +1,4 @@
-# Yenaganti Vignesh — Developer Portfolio
+# Vignesh Yenaganti — Developer Portfolio
 
 Personal engineering portfolio hosted on GitHub Pages at **https://vignesh277.github.io**.
 
